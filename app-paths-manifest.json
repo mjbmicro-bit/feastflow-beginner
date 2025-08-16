@@ -1,0 +1,7 @@
+{
+  "/page": "app/page.js",
+  "/orders/page": "app/orders/page.js",
+  "/api/mock/orders/route": "app/api/mock/orders/route.js",
+  "/api/mock/guests/route": "app/api/mock/guests/route.js",
+  "/guests/page": "app/guests/page.js"
+}
